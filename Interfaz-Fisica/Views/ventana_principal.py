@@ -4,23 +4,22 @@
 #
 # Created by: PyQt5 UI code generator 5.9.2
 #
-# WARNING! All changes made in this file will be lost!
 
 from PyQt5 import QtCore, QtGui, QtWidgets
 
 class Ui_mainWindow(object):
     def setupUi(self, mainWindow):
         mainWindow.setObjectName("mainWindow")
-        mainWindow.resize(713, 469)
+        mainWindow.resize(800, 520)
         self.centralwidget = QtWidgets.QWidget(mainWindow)
         self.centralwidget.setObjectName("centralwidget")
         self.label = QtWidgets.QLabel(self.centralwidget)
-        self.label.setGeometry(QtCore.QRect(160, 40, 371, 136))
+        self.label.setGeometry(QtCore.QRect(120, 30, 550, 120))
         self.label.setTextFormat(QtCore.Qt.AutoText)
         self.label.setAlignment(QtCore.Qt.AlignCenter)
         self.label.setObjectName("label")
         self.Description = QtWidgets.QPushButton(self.centralwidget)
-        self.Description.setGeometry(QtCore.QRect(220, 250, 271, 41))
+        self.Description.setGeometry(QtCore.QRect(225, 250, 350, 41))
         font = QtGui.QFont()
         font.setFamily("Times New Roman")
         font.setPointSize(12)
@@ -30,7 +29,7 @@ class Ui_mainWindow(object):
         self.Description.setLayoutDirection(QtCore.Qt.LeftToRight)
         self.Description.setObjectName("Description")
         self.DataEntry = QtWidgets.QPushButton(self.centralwidget)
-        self.DataEntry.setGeometry(QtCore.QRect(220, 200, 271, 41))
+        self.DataEntry.setGeometry(QtCore.QRect(225, 200, 350, 41))
         sizePolicy = QtWidgets.QSizePolicy(QtWidgets.QSizePolicy.Minimum, QtWidgets.QSizePolicy.Fixed)
         sizePolicy.setHorizontalStretch(0)
         sizePolicy.setVerticalStretch(0)
@@ -44,7 +43,7 @@ class Ui_mainWindow(object):
         self.DataEntry.setFont(font)
         self.DataEntry.setObjectName("Input Data")
         self.SoftwareDescription = QtWidgets.QPushButton(self.centralwidget)
-        self.SoftwareDescription.setGeometry(QtCore.QRect(220, 300, 271, 41))
+        self.SoftwareDescription.setGeometry(QtCore.QRect(225, 300, 350, 41))
         sizePolicy = QtWidgets.QSizePolicy(QtWidgets.QSizePolicy.Minimum, QtWidgets.QSizePolicy.Fixed)
         sizePolicy.setHorizontalStretch(0)
         sizePolicy.setVerticalStretch(0)
@@ -58,7 +57,7 @@ class Ui_mainWindow(object):
         self.SoftwareDescription.setFont(font)
         self.SoftwareDescription.setObjectName("Software Manual")
         self.Abbreviations = QtWidgets.QPushButton(self.centralwidget)
-        self.Abbreviations.setGeometry(QtCore.QRect(220, 350, 271, 41))
+        self.Abbreviations.setGeometry(QtCore.QRect(225, 350, 350, 41))
         sizePolicy = QtWidgets.QSizePolicy(QtWidgets.QSizePolicy.Minimum, QtWidgets.QSizePolicy.Fixed)
         sizePolicy.setHorizontalStretch(0)
         sizePolicy.setVerticalStretch(0)
@@ -72,13 +71,13 @@ class Ui_mainWindow(object):
         self.Abbreviations.setFont(font)
         self.Abbreviations.setObjectName("Abbreviations")
         self.Logo_GFM = QtWidgets.QLabel(self.centralwidget)
-        self.Logo_GFM.setGeometry(QtCore.QRect(30, 40, 81, 81))
+        self.Logo_GFM.setGeometry(QtCore.QRect(30, 30, 81, 81))
         self.Logo_GFM.setText("")
         self.Logo_GFM.setPixmap(QtGui.QPixmap("../Img/GSM.jpg"))
         self.Logo_GFM.setScaledContents(True)
         self.Logo_GFM.setObjectName("Logo_GFM")
         self.Logo_Telematics = QtWidgets.QLabel(self.centralwidget)
-        self.Logo_Telematics.setGeometry(QtCore.QRect(550, 40, 151, 71))
+        self.Logo_Telematics.setGeometry(QtCore.QRect(680, 30, 100, 50))
         self.Logo_Telematics.setTabletTracking(False)
         self.Logo_Telematics.setFocusPolicy(QtCore.Qt.NoFocus)
         self.Logo_Telematics.setAcceptDrops(False)
@@ -87,7 +86,7 @@ class Ui_mainWindow(object):
         self.Logo_Telematics.setScaledContents(True)
         self.Logo_Telematics.setObjectName("Logo_Telematics")
         self.label_4 = QtWidgets.QLabel(self.centralwidget)
-        self.label_4.setGeometry(QtCore.QRect(550, 350, 131, 61))
+        self.label_4.setGeometry(QtCore.QRect(680, 400, 100, 70))
         self.label_4.setText("")
         self.label_4.setPixmap(QtGui.QPixmap("../Img/Uptc_Logo.png"))
         self.label_4.setScaledContents(True)
