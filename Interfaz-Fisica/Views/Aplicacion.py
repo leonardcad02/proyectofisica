@@ -101,8 +101,8 @@ class App(QtWidgets.QMainWindow, Ui_VentanaTco):
 
     def initUI(self):
         self.setWindowTitle(self.title)
-        self.setMinimumSize(1200, 750)
-        self.setMaximumSize(1200, 750)
+        self.setMinimumSize(1350, 800)
+        self.setMaximumSize(1350, 800)
         self.setWindowIcon(QtGui.QIcon(self.iconName))
 
         # crear el menu

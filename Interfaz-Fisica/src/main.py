@@ -6,21 +6,22 @@ This module provides the entry point for the superconductor critical parameters
 calculation application. It supports both the legacy UI and the new refactored architecture.
 
 Usage:
-    python main.py           # Run with refactored architecture (Main Window)
-    python main.py --analysis# Run analysis window directly
-    python main.py --legacy  # Run with legacy Aplicacion.py
+    python main.py            # Run with refactored architecture (Main Window)
+    python main.py --analysis # Run analysis window directly
+    python main.py --legacy   # Run with legacy Aplicacion.py
 """
 import sys
 import os
 from pathlib import Path
 
-# Add paths for imports
-BASE_DIR = Path(__file__).parent.parent
+# Add paths for imports - must be done before any local imports
+SRC_DIR = Path(__file__).parent
+BASE_DIR = SRC_DIR.parent
+sys.path.insert(0, str(SRC_DIR))  # Add src/ directory first
 sys.path.insert(0, str(BASE_DIR))
 sys.path.insert(0, str(BASE_DIR / 'Views'))
-sys.path.insert(0, str(BASE_DIR / 'src'))
 
-from PyQt5 import QtWidgets, QtGui
+from PyQt5 import QtWidgets
 
 from config.constants import APP_CONFIG
 
